@@ -47,12 +47,12 @@ graph TD
     HITL -->|Rejected| Supervisor
 ```
 - **Key Tech:** Vertex AI / Bedrock, Custom MCP Server, LangGraph, Qdrant, OpenTelemetry.
-- **Repository Link:** [View Code Repo](https://github.com)
+- **Repository Link:** [View Code Repo]()
 
 ### 2. Enterprise LLMOps Pipeline: Tracing, Evaluation & Guardrails
 - **Core Problem:** Real-time latency evaluation, cost monitoring, and policy enforcement across a multi-tenant LLM gateway.
 - **Key Tech:** Azure OpenAI, Arize Phoenix / LangSmith, NeMo Guardrails, Prometheus, Grafana.
-- **Repository Link:** [View Code Repo](https://github.com)
+- **Repository Link:** [View Code Repo]()
 
 ---
 
@@ -65,4 +65,4 @@ Every POC repository in this profile acts as a miniature production blueprint co
 
 ---
 
-📫 **Connect with me:** [LinkedIn](https://www.linkedin.com/in/sadik-ali-b963829/) 
+📫 **Connect with me:** [Sadik Ali(https://www.linkedin.com/in/sadik-ali-b963829/) 
